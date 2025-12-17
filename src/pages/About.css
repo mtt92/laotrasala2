@@ -1,0 +1,142 @@
+.about-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.about-hero {
+  background: var(--gradient-secondary);
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2C3E50;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+}
+
+/* Animated blobs */
+.animated-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.3;
+}
+
+.blob-1 {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, var(--coral-pink), var(--sunny-yellow));
+  top: -100px;
+  left: -100px;
+  animation: float 10s infinite ease-in-out;
+}
+
+.blob-2 {
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, var(--electric-blue), var(--vibrant-green));
+  bottom: -150px;
+  right: -100px;
+  animation: float 12s infinite ease-in-out reverse;
+}
+
+/* Content Section */
+.about-content {
+  padding: 4rem 0;
+}
+
+.about-text {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--midnight);
+  margin-bottom: 1.5rem;
+}
+
+.lead-text {
+  font-size: 1.4rem !important;
+  font-weight: 500;
+  color: var(--deep-purple);
+  margin-bottom: 2rem !important;
+}
+
+/* Values Section */
+.values-section {
+  margin-top: 3rem;
+}
+
+.values-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--midnight);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.value-card {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.value-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.value-card h3 {
+  font-size: 1.5rem;
+  color: var(--midnight);
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  font-size: 1rem;
+  color: var(--midnight);
+  opacity: 0.8;
+}
+
+/* Animaciones */
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(30px, -30px) rotate(120deg); }
+  66% { transform: translate(-20px, 20px) rotate(240deg); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .about-text p {
+    font-size: 1.1rem;
+  }
+  
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
